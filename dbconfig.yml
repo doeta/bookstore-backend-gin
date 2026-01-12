@@ -1,0 +1,9 @@
+development:
+  dialect: postgres
+  datasource: ${DATABASE_URL}
+  dir: migrations
+
+production:
+  dialect: postgres
+  datasource: ${DATABASE_URL}
+  dir: migrations
